@@ -1,0 +1,118 @@
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: url("images/hearts-bg.png") center/cover no-repeat;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  font-family: 'Pacifico', cursive;
+  text-align: center;
+  padding: 20px;
+}
+
+/* Hearts */
+.hearts span {
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  background: red;
+  transform: rotate(45deg);
+  animation: float 6s linear infinite;
+}
+
+.hearts span::before,
+.hearts span::after {
+  content: "";
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  background: red;
+  border-radius: 50%;
+}
+
+.hearts span::before {
+  top: -10px;
+  left: 0;
+}
+
+.hearts span::after {
+  left: -10px;
+  top: 0;
+}
+
+@keyframes float {
+  0% {
+    transform: translateY(100vh) rotate(45deg);
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(-10vh) rotate(45deg);
+    opacity: 1;
+  }
+}
+
+/* Teddy */
+.teddy {
+  width: min(70vw, 220px);
+  margin-bottom: 10px;
+}
+
+/* Question */
+.question {
+  font-size: clamp(26px, 6vw, 44px);
+  margin: 20px 0;
+}
+
+/* Buttons */
+.buttons {
+  display: flex;
+  gap: 20px;
+}
+
+button {
+  font-size: 20px;
+  padding: 12px 24px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+}
+
+.yes {
+  background: #2ecc71;
+  color: white;
+}
+
+.no {
+  background: #e74c3c;
+  color: white;
+}
+
+/* LETTER PAGE */
+.letter-body {
+  background: #ffe6f0;
+  overflow-y: auto;
+}
+
+.letter-title {
+  margin-top: 30px;
+  font-size: clamp(28px, 6vw, 42px);
+}
+
+.letter {
+  background: white;
+  width: min(90vw, 700px);
+  margin: 30px auto;
+  padding: 30px;
+  border-radius: 20px;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
